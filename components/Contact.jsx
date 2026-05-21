@@ -7,7 +7,7 @@ import linkedInIcon from "../public/linkedin.png";
 
 const Contact = () => {
   const openSocials = (link) => {
-    window.open(link, "_blank", "noopener,noreferrer");
+    window.open(link, "_blank", "noreferrer");
   };
 
   return (
